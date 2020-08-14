@@ -1,0 +1,1 @@
+<footers> copyright© 2020 - all right reserved </footers>
